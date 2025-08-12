@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pdfplumber
+pandas
+python-multipart
+python-magic-bin
+unstructured[pdf]
+camelot
+tempfile
+os
+io
+StreamingResponse
